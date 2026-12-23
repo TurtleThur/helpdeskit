@@ -1,0 +1,95 @@
+REVISI INI (dibanding revisi 2)
+M	README.md
+M	app/Http/Controllers/Admin/DashboardController.php
+M	app/Http/Controllers/Admin/ScheduleController.php
+M	app/Http/Controllers/Admin/TechnicianController.php
+M	app/Models/ScheduleException.php
+M	app/Models/Technician.php
+A	app/Services/ShiftScheduleService.php
+A	app/Services/TechnicianCodeGenerator.php
+M	app/Services/TechnicianEligibilityService.php
+A	database/migrations/2026_12_24_000001_add_all_technicians_to_schedule_exceptions.php
+A	database/migrations/2026_12_24_000002_create_code_sequences_table.php
+A	database/migrations/2026_12_24_000003_enforce_one_shift_per_technician.php
+A	docs/11-revisi-shift-kode.md
+M	public/assets/app.css
+M	resources/views/admin/schedules/_exception_fields.blade.php
+M	resources/views/admin/schedules/index.blade.php
+M	resources/views/admin/technicians/form.blade.php
+M	resources/views/technician/dashboard.blade.php
+M	tests/Feature/AccountManagementTest.php
+A	tests/Feature/TechnicianShiftRevisionTest.php
+
+KUMULATIF dibanding ZIP asli - DIUBAH/BARU
+.env.example
+README.md
+app/Http/Controllers/Admin/DashboardController.php
+app/Http/Controllers/Admin/ScheduleController.php
+app/Http/Controllers/Admin/TechnicianController.php
+app/Http/Controllers/Admin/TicketController.php
+app/Http/Controllers/AttachmentController.php
+app/Http/Controllers/Auth/LoginController.php
+app/Http/Controllers/ChatbotController.php
+app/Http/Controllers/NotificationController.php
+app/Http/Controllers/Technician/DashboardController.php
+app/Http/Controllers/Technician/TicketController.php
+app/Http/Controllers/TicketChatController.php
+app/Models/Attachment.php
+app/Models/ChatbotSession.php
+app/Models/ScheduleException.php
+app/Models/Technician.php
+app/Models/Ticket.php
+app/Models/TicketMessage.php
+app/Models/WorkSchedule.php
+app/Policies/TicketPolicy.php
+app/Providers/AppServiceProvider.php
+app/Services/ChatbotService.php
+app/Services/ShiftScheduleService.php
+app/Services/TechnicianCodeGenerator.php
+app/Services/TechnicianEligibilityService.php
+app/Services/TicketAssignmentService.php
+app/Services/TicketService.php
+config/helpdesk.php
+database/migrations/2026_12_22_000001_revise_assignment_and_chat.php
+database/migrations/2026_12_22_000002_move_attachments_to_private_disk.php
+database/migrations/2026_12_23_000001_add_queue_time_and_shift_groups.php
+database/migrations/2026_12_24_000001_add_all_technicians_to_schedule_exceptions.php
+database/migrations/2026_12_24_000002_create_code_sequences_table.php
+database/migrations/2026_12_24_000003_enforce_one_shift_per_technician.php
+database/seeders/DatabaseSeeder.php
+docs/08-revisi.md
+docs/10-revisi-lanjutan.md
+docs/11-revisi-shift-kode.md
+public/assets/app.css
+public/assets/app.js
+resources/views/admin/dashboard.blade.php
+resources/views/admin/schedules/_exception_fields.blade.php
+resources/views/admin/schedules/index.blade.php
+resources/views/admin/technicians/form.blade.php
+resources/views/admin/technicians/index.blade.php
+resources/views/admin/tickets/index.blade.php
+resources/views/chatbot/show.blade.php
+resources/views/landing.blade.php
+resources/views/layouts/app.blade.php
+resources/views/technician/dashboard.blade.php
+resources/views/technician/tickets/index.blade.php
+resources/views/tickets/_messages.blade.php
+resources/views/tickets/show.blade.php
+routes/console.php
+routes/web.php
+tests/Feature/AccessControlTest.php
+tests/Feature/AccountManagementTest.php
+tests/Feature/Concerns/CreatesHelpdeskFixtures.php
+tests/Feature/QueueScheduleRevisionTest.php
+tests/Feature/RevisionTest.php
+tests/Feature/TechnicianShiftRevisionTest.php
+tests/Feature/TicketAssignmentTest.php
+tests/Feature/TicketAttachmentTest.php
+tests/Feature/TicketCompletionTest.php
+
+DIHAPUS
+app/Console/Commands/ExpireAssignments.php
+app/Console/Commands/SyncPresence.php
+app/Http/Controllers/Technician/PresenceController.php
+app/Models/TechnicianPresence.php
+tests/Feature/TechnicianPresenceTest.php
